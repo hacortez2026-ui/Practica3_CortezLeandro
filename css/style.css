@@ -1,0 +1,25 @@
+*{
+    padding: 0;
+    margin: 0;
+    background-color: bisque;
+}
+
+
+main{ 
+    float: left;
+    background-color: white;
+}
+
+img{
+    float: left;
+}
+
+h1{
+    float: initial;
+    background-color: white;
+}
+
+article{
+    background-color: white;
+    float: left;
+}
